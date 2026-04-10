@@ -107,7 +107,7 @@ class Battle:
 
 def run_game():
     print("\n" + "=" * 45)
-    print("     SOL CHARACTER ENGINE")
+    print("             CHARACTER ENGINE")
     print("=" * 45)
 
     hero = Player("Hero")
